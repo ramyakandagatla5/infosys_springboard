@@ -1,0 +1,868 @@
+[
+  {
+    "internship_id": "INT001",
+    "internship_title": "Python Backend Developer Intern",
+    "company_name": "CodeCraft Systems (Synthetic Sample)",
+    "category": "Python Development",
+    "description": "Design and maintain high-performance asynchronous microservices using Python, FastAPI, and SQLAlchemy. Implement automated unit testing and integrate with PostgreSQL database clusters.",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "SQL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "Redis",
+      "Pytest",
+      "Alembic"
+    ],
+    "education_requirements": "Pursuing B.Tech/B.E. or M.S. in Computer Science, IT, or related technical disciplines",
+    "experience_requirements": "0-1 years; academic or personal project experience with Python and REST APIs",
+    "location": "Bangalore, India",
+    "work_mode": "Hybrid",
+    "duration": "6 Months",
+    "stipend": "INR 25,000 / month",
+    "other_requirements": "Strong understanding of data structures, algorithms, and OOP principles. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT002",
+    "internship_title": "Python Automation & Scripting Intern",
+    "company_name": "Automata Networks (Synthetic Sample)",
+    "category": "Python Development",
+    "description": "Develop automated test harnesses, web scrapers, and task automation pipelines using Python, Selenium, and Bash. Optimize operational workflows and monitor CI/CD execution.",
+    "required_skills": [
+      "Python",
+      "Bash",
+      "Selenium",
+      "Git",
+      "Linux"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "Regex",
+      "GitHub Actions"
+    ],
+    "education_requirements": "Undergraduate student in Engineering, BCA, or MCA",
+    "experience_requirements": "0-1 years with Python scripting and command-line tools",
+    "location": "Pune, India",
+    "work_mode": "Remote",
+    "duration": "3 Months",
+    "stipend": "INR 18,000 / month",
+    "other_requirements": "Familiarity with regular expressions and Linux environments. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT003",
+    "internship_title": "Backend Systems Engineering Intern",
+    "company_name": "NexusCloud Technologies (Synthetic Sample)",
+    "category": "Backend Development",
+    "description": "Engineer resilient distributed backend services, handle high-throughput database transactions, and implement API security and rate-limiting protocols.",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "Django",
+      "PostgreSQL",
+      "Redis"
+    ],
+    "preferred_skills": [
+      "Microservices",
+      "Docker",
+      "Kubernetes",
+      "RabbitMQ"
+    ],
+    "education_requirements": "B.Tech/B.E. in Computer Science or Information Technology",
+    "experience_requirements": "Hands-on experience developing RESTful web APIs and database schemas",
+    "location": "Hyderabad, India",
+    "work_mode": "Hybrid",
+    "duration": "6 Months",
+    "stipend": "INR 30,000 / month",
+    "other_requirements": "Knowledge of SQL query optimization and database indexing. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT004",
+    "internship_title": "API & Cloud Backend Intern",
+    "company_name": "StratoScale Labs (Synthetic Sample)",
+    "category": "Backend Development",
+    "description": "Build serverless API integrations, event-driven microservices, and webhook pipelines deployed on AWS infrastructure.",
+    "required_skills": [
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL",
+      "AWS",
+      "REST API"
+    ],
+    "preferred_skills": [
+      "GraphQL",
+      "Docker",
+      "Jest"
+    ],
+    "education_requirements": "Enrolled in Computer Engineering or related STEM degree",
+    "experience_requirements": "0-1 years; demonstrated backend coding projects on GitHub",
+    "location": "Mumbai, India",
+    "work_mode": "Remote",
+    "duration": "4 Months",
+    "stipend": "INR 22,000 / month",
+    "other_requirements": "Good grasp of asynchronous programming and RESTful standards. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT005",
+    "internship_title": "Full Stack Developer Intern (React + Python)",
+    "company_name": "Vertex Interactive (Synthetic Sample)",
+    "category": "Full Stack Development",
+    "description": "Create intuitive responsive web applications with React frontend and FastAPI backend. Manage state with Redux and integrate relational databases.",
+    "required_skills": [
+      "React",
+      "JavaScript",
+      "Python",
+      "FastAPI",
+      "HTML",
+      "CSS"
+    ],
+    "preferred_skills": [
+      "TypeScript",
+      "Tailwind",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "education_requirements": "B.Tech/B.S. in Computer Science, Software Engineering, or Web Development",
+    "experience_requirements": "Experience building end-to-end web apps with frontend and backend components",
+    "location": "Bangalore, India",
+    "work_mode": "Hybrid",
+    "duration": "6 Months",
+    "stipend": "INR 28,000 / month",
+    "other_requirements": "Portfolio or GitHub links to full-stack projects required. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT006",
+    "internship_title": "MERN Stack Engineering Intern",
+    "company_name": "PulseWave Software (Synthetic Sample)",
+    "category": "Full Stack Development",
+    "description": "Collaborate on scalable web portals using MongoDB, Express.js, React, and Node.js. Build interactive dashboards and authentication flows.",
+    "required_skills": [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JavaScript"
+    ],
+    "preferred_skills": [
+      "TypeScript",
+      "Redux",
+      "JWT",
+      "AWS"
+    ],
+    "education_requirements": "BCA, MCA, or B.Tech in IT / Computer Science",
+    "experience_requirements": "0-1 years with MERN stack project portfolio",
+    "location": "Chennai, India",
+    "work_mode": "Remote",
+    "duration": "3 Months",
+    "stipend": "INR 20,000 / month",
+    "other_requirements": "Strong understanding of client-server architecture and JSON APIs. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT007",
+    "internship_title": "Machine Learning Research Intern",
+    "company_name": "CognitiveCore AI (Synthetic Sample)",
+    "category": "AI/ML",
+    "description": "Develop and benchmark supervised and unsupervised machine learning models. Perform feature engineering, cross-validation, and hyperparameter tuning.",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Scikit-Learn",
+      "NumPy",
+      "Pandas"
+    ],
+    "preferred_skills": [
+      "TensorFlow",
+      "PyTorch",
+      "Data Visualization",
+      "SQL"
+    ],
+    "education_requirements": "Pursuing B.Tech/M.Tech/M.S. in AI, Data Science, CS, or Mathematics",
+    "experience_requirements": "Academic coursework or Kaggle/competition experience in Machine Learning",
+    "location": "Gurgaon, India",
+    "work_mode": "Hybrid",
+    "duration": "6 Months",
+    "stipend": "INR 35,000 / month",
+    "other_requirements": "Solid foundation in linear algebra, statistics, and loss optimization. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT008",
+    "internship_title": "Deep Learning & Computer Vision Intern",
+    "company_name": "VisionaryAI Labs (Synthetic Sample)",
+    "category": "AI/ML",
+    "description": "Train convolutional neural networks and transformer backbones for object detection, image classification, and semantic segmentation tasks.",
+    "required_skills": [
+      "Python",
+      "PyTorch",
+      "OpenCV",
+      "Deep Learning",
+      "Computer Vision"
+    ],
+    "preferred_skills": [
+      "TensorFlow",
+      "CUDA",
+      "Docker",
+      "Albumentations"
+    ],
+    "education_requirements": "B.Tech/M.S. in Electrical, Electronics, or Computer Science",
+    "experience_requirements": "Demonstrated project work with PyTorch or torchvision",
+    "location": "Bangalore, India",
+    "work_mode": "Remote",
+    "duration": "6 Months",
+    "stipend": "INR 32,000 / month",
+    "other_requirements": "Experience with image preprocessing pipelines and GPU compute. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT009",
+    "internship_title": "Data Science & Predictive Modeling Intern",
+    "company_name": "InsightSphere Analytics (Synthetic Sample)",
+    "category": "Data Science",
+    "description": "Extract business insights from large relational datasets, construct predictive regression/classification pipelines, and visualize findings.",
+    "required_skills": [
+      "Python",
+      "Data Science",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "Scikit-Learn"
+    ],
+    "preferred_skills": [
+      "Matplotlib",
+      "Seaborn",
+      "Power BI",
+      "Statsmodels"
+    ],
+    "education_requirements": "Degree in Statistics, Mathematics, Economics, or Computer Science",
+    "experience_requirements": "Experience conducting exploratory data analysis (EDA) and data wrangling",
+    "location": "Mumbai, India",
+    "work_mode": "Hybrid",
+    "duration": "6 Months",
+    "stipend": "INR 25,000 / month",
+    "other_requirements": "Strong analytical reasoning and data storytelling presentation skills. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT010",
+    "internship_title": "Applied Data Scientist Intern",
+    "company_name": "QuantMetrics Corp (Synthetic Sample)",
+    "category": "Data Science",
+    "description": "Build algorithmic forecasting models, anomaly detection systems, and automated ETL data cleansing scripts.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "Data Science",
+      "Pandas"
+    ],
+    "preferred_skills": [
+      "Airflow",
+      "BigQuery",
+      "Tableau",
+      "Docker"
+    ],
+    "education_requirements": "Undergraduate or Postgraduate student in Quantitative disciplines",
+    "experience_requirements": "0-1 years; demonstrated proficiency in SQL joins and statistical analysis",
+    "location": "Bangalore, India",
+    "work_mode": "Remote",
+    "duration": "4 Months",
+    "stipend": "INR 26,000 / month",
+    "other_requirements": "Ability to translate business requirements into quantitative models. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT011",
+    "internship_title": "Generative AI & LLM Engineer Intern",
+    "company_name": "Synthetix AI (Synthetic Sample)",
+    "category": "Generative AI",
+    "description": "Build Retrieval-Augmented Generation (RAG) applications, evaluate vector search retrievers, and integrate state-of-the-art open-source LLMs.",
+    "required_skills": [
+      "Python",
+      "Generative AI",
+      "Large Language Models",
+      "LangChain",
+      "Vector Database"
+    ],
+    "preferred_skills": [
+      "RAG",
+      "ChromaDB",
+      "HuggingFace",
+      "FastAPI",
+      "PyTorch"
+    ],
+    "education_requirements": "B.Tech/M.S. in Computer Science, Data Science, or Artificial Intelligence",
+    "experience_requirements": "Experience developing generative AI, RAG, or chatbot applications",
+    "location": "Bangalore, India",
+    "work_mode": "Hybrid",
+    "duration": "6 Months",
+    "stipend": "INR 35,000 / month",
+    "other_requirements": "Familiarity with embedding models, tokenizers, and prompt engineering. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT012",
+    "internship_title": "NLP & RAG Application Intern",
+    "company_name": "LinguisticFlow AI (Synthetic Sample)",
+    "category": "Generative AI",
+    "description": "Fine-tune open-weights language models, implement dense retrieval systems, and optimize latency of semantic query processing.",
+    "required_skills": [
+      "Python",
+      "NLP",
+      "Transformers",
+      "HuggingFace",
+      "FastAPI"
+    ],
+    "preferred_skills": [
+      "ChromaDB",
+      "LLM",
+      "Sentence-Transformers",
+      "Groq API"
+    ],
+    "education_requirements": "B.Tech/M.Tech in CS or NLP/Computational Linguistics",
+    "experience_requirements": "Hands-on projects with text embeddings and modern transformer architectures",
+    "location": "Hyderabad, India",
+    "work_mode": "Remote",
+    "duration": "5 Months",
+    "stipend": "INR 30,000 / month",
+    "other_requirements": "Deep understanding of vector similarity metrics and prompt construction. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT013",
+    "internship_title": "Business & Data Analytics Intern",
+    "company_name": "MetricStream Consulting (Synthetic Sample)",
+    "category": "Data Analytics",
+    "description": "Transform raw operational data into actionable KPI dashboards, write complex analytical SQL queries, and present reports to leadership.",
+    "required_skills": [
+      "SQL",
+      "Power BI",
+      "Data Analytics",
+      "Excel",
+      "Data Visualization"
+    ],
+    "preferred_skills": [
+      "Python",
+      "Tableau",
+      "Pandas",
+      "Business Intelligence"
+    ],
+    "education_requirements": "BBA, B.Com, B.Sc, or B.Tech with focus on analytics",
+    "experience_requirements": "Proficiency with spreadsheet modeling, pivot tables, and dashboard design",
+    "location": "Delhi NCR, India",
+    "work_mode": "Hybrid",
+    "duration": "3 Months",
+    "stipend": "INR 20,000 / month",
+    "other_requirements": "Strong communication and ability to present quantitative charts clearly. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT014",
+    "internship_title": "Product Analytics Intern",
+    "company_name": "GrowthLoop Digital (Synthetic Sample)",
+    "category": "Data Analytics",
+    "description": "Track user engagement metrics, run funnel analysis, and perform A/B test statistical evaluations for mobile and web apps.",
+    "required_skills": [
+      "SQL",
+      "Python",
+      "Data Analytics",
+      "Pandas",
+      "Data Visualization"
+    ],
+    "preferred_skills": [
+      "Mixpanel",
+      "Google Analytics",
+      "A/B Testing",
+      "Tableau"
+    ],
+    "education_requirements": "Degree in Economics, Information Systems, or Statistics",
+    "experience_requirements": "Coursework or project in product analytics or cohort retention metrics",
+    "location": "Bangalore, India",
+    "work_mode": "Remote",
+    "duration": "4 Months",
+    "stipend": "INR 22,000 / month",
+    "other_requirements": "Familiarity with event tracking schemas and retention metrics. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT015",
+    "internship_title": "Java Enterprise Backend Intern",
+    "company_name": "Titanium Enterprise Labs (Synthetic Sample)",
+    "category": "Java Development",
+    "description": "Build robust corporate banking and transaction processing microservices using Java 17+, Spring Boot, and PostgreSQL.",
+    "required_skills": [
+      "Java",
+      "Spring Boot",
+      "SQL",
+      "PostgreSQL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Hibernate",
+      "Microservices",
+      "Docker",
+      "Maven"
+    ],
+    "education_requirements": "B.Tech/B.E. in Computer Science or Information Technology",
+    "experience_requirements": "Solid understanding of Core Java, multithreading, and Spring Boot framework",
+    "location": "Pune, India",
+    "work_mode": "On-site",
+    "duration": "6 Months",
+    "stipend": "INR 24,000 / month",
+    "other_requirements": "Good grasp of OOP, design patterns (Singleton, Factory), and JDBC/JPA. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT016",
+    "internship_title": "Java Full Stack Developer Intern",
+    "company_name": "AlphaSoft Technologies (Synthetic Sample)",
+    "category": "Java Development",
+    "description": "Develop full-stack web modules with Angular frontend and Spring Boot microservice backends connected to MySQL.",
+    "required_skills": [
+      "Java",
+      "Spring Boot",
+      "Angular",
+      "TypeScript",
+      "MySQL"
+    ],
+    "preferred_skills": [
+      "HTML",
+      "CSS",
+      "REST API",
+      "Jenkins"
+    ],
+    "education_requirements": "B.Tech/MCA/B.Sc Computer Science",
+    "experience_requirements": "0-1 years; academic projects in Java and frontend frameworks",
+    "location": "Chennai, India",
+    "work_mode": "Hybrid",
+    "duration": "6 Months",
+    "stipend": "INR 22,000 / month",
+    "other_requirements": "Knowledge of RESTful communication and database normalization. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT017",
+    "internship_title": "Frontend Web Developer Intern",
+    "company_name": "PixelCanvas Studios (Synthetic Sample)",
+    "category": "Web Development",
+    "description": "Craft pixel-perfect, accessible, and responsive user interfaces using modern React, TypeScript, and CSS Tailwind.",
+    "required_skills": [
+      "React",
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS"
+    ],
+    "preferred_skills": [
+      "Tailwind",
+      "Next.js",
+      "Figma",
+      "Redux"
+    ],
+    "education_requirements": "Degree in Design, Web Development, or Computer Science",
+    "experience_requirements": "Demonstrated portfolio of responsive web pages and components",
+    "location": "Mumbai, India",
+    "work_mode": "Remote",
+    "duration": "3 Months",
+    "stipend": "INR 18,000 / month",
+    "other_requirements": "Familiarity with cross-browser compatibility and web performance optimization. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT018",
+    "internship_title": "UI/UX & Web Interface Intern",
+    "company_name": "AuraFlow Designs (Synthetic Sample)",
+    "category": "Web Development",
+    "description": "Transform wireframes into high-fidelity web experiences using Vue.js and standard semantic HTML/CSS.",
+    "required_skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Vue.js",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Tailwind",
+      "Sass",
+      "Figma",
+      "Responsive Design"
+    ],
+    "education_requirements": "Undergraduate student in technical or multimedia discipline",
+    "experience_requirements": "Experience converting UI mockups into clean code",
+    "location": "Bangalore, India",
+    "work_mode": "Remote",
+    "duration": "3 Months",
+    "stipend": "INR 16,000 / month",
+    "other_requirements": "Strong eye for typography, alignment, and modern aesthetic. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT019",
+    "internship_title": "Cloud Infrastructure Engineering Intern",
+    "company_name": "CloudMatrix Global (Synthetic Sample)",
+    "category": "Cloud Computing",
+    "description": "Provision and maintain multi-region cloud resources across AWS and Azure using Terraform infrastructure-as-code.",
+    "required_skills": [
+      "AWS",
+      "Linux",
+      "Terraform",
+      "Docker",
+      "Bash"
+    ],
+    "preferred_skills": [
+      "Azure",
+      "Kubernetes",
+      "CloudFormation",
+      "Python"
+    ],
+    "education_requirements": "B.Tech/B.E. in Computer Science, IT, or Cloud Engineering",
+    "experience_requirements": "Hands-on familiarity with cloud consoles, VPCs, EC2, and IAM permissions",
+    "location": "Hyderabad, India",
+    "work_mode": "Hybrid",
+    "duration": "6 Months",
+    "stipend": "INR 28,000 / month",
+    "other_requirements": "AWS Cloud Practitioner or Solutions Architect foundational knowledge preferred. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT020",
+    "internship_title": "AWS Cloud Operations Intern",
+    "company_name": "Skyline Systems (Synthetic Sample)",
+    "category": "Cloud Computing",
+    "description": "Monitor cloud resource utilization, set up CloudWatch alarms, and automate cost-saving instance scheduling with Python Lambda functions.",
+    "required_skills": [
+      "AWS",
+      "Python",
+      "Linux",
+      "Git",
+      "Bash"
+    ],
+    "preferred_skills": [
+      "Serverless",
+      "S3",
+      "EC2",
+      "Docker"
+    ],
+    "education_requirements": "Degree in Engineering or Computer Applications",
+    "experience_requirements": "0-1 years; academic cloud laboratory experience",
+    "location": "Pune, India",
+    "work_mode": "Remote",
+    "duration": "4 Months",
+    "stipend": "INR 20,000 / month",
+    "other_requirements": "Basic understanding of DNS, networking CIDR blocks, and load balancing. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT021",
+    "internship_title": "DevOps & Site Reliability Intern",
+    "company_name": "OpsAnchor Technologies (Synthetic Sample)",
+    "category": "DevOps",
+    "description": "Construct automated CI/CD deployment pipelines using GitHub Actions and Docker, and configure Kubernetes cluster pods.",
+    "required_skills": [
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Git",
+      "Linux"
+    ],
+    "preferred_skills": [
+      "Jenkins",
+      "Terraform",
+      "Python",
+      "Prometheus"
+    ],
+    "education_requirements": "B.Tech/B.E. in Computer Science or Software Engineering",
+    "experience_requirements": "Experience containerizing applications and configuring build scripts",
+    "location": "Bangalore, India",
+    "work_mode": "Hybrid",
+    "duration": "6 Months",
+    "stipend": "INR 30,000 / month",
+    "other_requirements": "Knowledge of microservice container lifecycle and logging agents. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT022",
+    "internship_title": "Continuous Integration Pipeline Intern",
+    "company_name": "BuildFlow Solutions (Synthetic Sample)",
+    "category": "DevOps",
+    "description": "Streamline software testing and packaging workflows with automated unit tests and Docker image scanning in CI/CD pipelines.",
+    "required_skills": [
+      "CI/CD",
+      "Docker",
+      "Bash",
+      "Git",
+      "Linux"
+    ],
+    "preferred_skills": [
+      "GitHub Actions",
+      "Python",
+      "Ansible",
+      "SonarQube"
+    ],
+    "education_requirements": "Undergraduate engineering student",
+    "experience_requirements": "Experience managing Git branches and automated build scripts",
+    "location": "Noida, India",
+    "work_mode": "Remote",
+    "duration": "3 Months",
+    "stipend": "INR 20,000 / month",
+    "other_requirements": "Passion for automation, test reliability, and developer tooling. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT023",
+    "internship_title": "Cybersecurity & Application Security Intern",
+    "company_name": "CyberGuard Defense (Synthetic Sample)",
+    "category": "Cybersecurity",
+    "description": "Perform vulnerability assessments, review web code for OWASP Top 10 vulnerabilities, and assist with penetration testing drills.",
+    "required_skills": [
+      "Linux",
+      "Network Security",
+      "Python",
+      "Bash",
+      "Git"
+    ],
+    "preferred_skills": [
+      "OWASP",
+      "Burp Suite",
+      "Wireshark",
+      "Cryptography",
+      "Nmap"
+    ],
+    "education_requirements": "B.Tech/B.S. in Information Security, Cybersecurity, or CS",
+    "experience_requirements": "CTF (Capture The Flag) participation or security lab experience",
+    "location": "Gurgaon, India",
+    "work_mode": "Hybrid",
+    "duration": "6 Months",
+    "stipend": "INR 25,000 / month",
+    "other_requirements": "Ethical mindset, deep appreciation for defense-in-depth architecture. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT024",
+    "internship_title": "SOC Analyst & Threat Intelligence Intern",
+    "company_name": "SentinelShield Labs (Synthetic Sample)",
+    "category": "Cybersecurity",
+    "description": "Analyze firewall logs, investigate SIEM alerts, and draft incident response playbooks for emerging malware threats.",
+    "required_skills": [
+      "Linux",
+      "Network Security",
+      "Bash",
+      "SQL",
+      "Python"
+    ],
+    "preferred_skills": [
+      "SIEM",
+      "Splunk",
+      "Wireshark",
+      "Incident Response"
+    ],
+    "education_requirements": "Degree in Cybersecurity, Computer Networks, or Information Assurance",
+    "experience_requirements": "Familiarity with TCP/IP protocols, packet analysis, and log aggregation",
+    "location": "Bangalore, India",
+    "work_mode": "Remote",
+    "duration": "4 Months",
+    "stipend": "INR 22,000 / month",
+    "other_requirements": "Security certifications like CompTIA Security+ are a plus. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT025",
+    "internship_title": "FastAPI & Microservices Backend Intern",
+    "company_name": "HyperScale Labs (Synthetic Sample)",
+    "category": "Backend Development",
+    "description": "Build asynchronous REST microservices with FastAPI, PostgreSQL, and Redis caching. Profile endpoint response times.",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Redis",
+      "Docker"
+    ],
+    "preferred_skills": [
+      "Kubernetes",
+      "Celery",
+      "Pytest",
+      "Alembic"
+    ],
+    "education_requirements": "B.Tech in CS/IT",
+    "experience_requirements": "Projects with FastAPI and relational database design",
+    "location": "Bangalore, India",
+    "work_mode": "Remote",
+    "duration": "6 Months",
+    "stipend": "INR 27,000 / month",
+    "other_requirements": "Experience with Docker containerization and async/await syntax. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT026",
+    "internship_title": "Generative AI Prompt Engineering & Evaluation Intern",
+    "company_name": "NeuroVerse Digital (Synthetic Sample)",
+    "category": "Generative AI",
+    "description": "Benchmark foundation models, design few-shot prompt workflows, and evaluate model hallucinations using RAG techniques.",
+    "required_skills": [
+      "Python",
+      "Generative AI",
+      "Large Language Models",
+      "LangChain",
+      "FastAPI"
+    ],
+    "preferred_skills": [
+      "RAG",
+      "Vector Database",
+      "HuggingFace",
+      "ChromaDB"
+    ],
+    "education_requirements": "Computer Science or Data Science student",
+    "experience_requirements": "Hands-on experience with LLM APIs and prompt optimization",
+    "location": "Hyderabad, India",
+    "work_mode": "Hybrid",
+    "duration": "5 Months",
+    "stipend": "INR 30,000 / month",
+    "other_requirements": "Familiarity with LLM metrics (BLEU, ROUGE, factual accuracy). Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT027",
+    "internship_title": "Data Engineering & Pipeline Intern",
+    "company_name": "DataLake Systems (Synthetic Sample)",
+    "category": "Data Science",
+    "description": "Build scheduled batch ETL workflows and ingestion pipelines using Python, SQL, and Apache Spark.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "PostgreSQL",
+      "Data Engineering",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Spark",
+      "Airflow",
+      "AWS",
+      "Docker"
+    ],
+    "education_requirements": "B.Tech/M.S. in CS, Data Engineering, or Information Systems",
+    "experience_requirements": "Experience writing analytical SQL queries and Python data transformation scripts",
+    "location": "Pune, India",
+    "work_mode": "Remote",
+    "duration": "6 Months",
+    "stipend": "INR 28,000 / month",
+    "other_requirements": "Knowledge of data warehousing concepts (star schema, columnar storage). Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT028",
+    "internship_title": "Junior Java Microservices Intern",
+    "company_name": "Zenith Financial Tech (Synthetic Sample)",
+    "category": "Java Development",
+    "description": "Develop RESTful endpoints for transactional banking APIs using Java, Spring Boot, and JPA Hibernate.",
+    "required_skills": [
+      "Java",
+      "Spring Boot",
+      "SQL",
+      "Git",
+      "REST API"
+    ],
+    "preferred_skills": [
+      "PostgreSQL",
+      "Docker",
+      "JUnit",
+      "Maven"
+    ],
+    "education_requirements": "B.Tech/B.E. in CS/IT or MCA",
+    "experience_requirements": "Coursework or mini-projects in Java and Spring framework",
+    "location": "Mumbai, India",
+    "work_mode": "On-site",
+    "duration": "6 Months",
+    "stipend": "INR 25,000 / month",
+    "other_requirements": "Understanding of relational databases and unit testing with JUnit. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT029",
+    "internship_title": "Cloud DevOps Automation Intern",
+    "company_name": "TerraCloud Networks (Synthetic Sample)",
+    "category": "Cloud Computing",
+    "description": "Automate cloud provisioning and container deployments using Terraform, Docker, and AWS services.",
+    "required_skills": [
+      "AWS",
+      "Docker",
+      "Linux",
+      "Terraform",
+      "CI/CD"
+    ],
+    "preferred_skills": [
+      "Kubernetes",
+      "Python",
+      "GitHub Actions",
+      "Bash"
+    ],
+    "education_requirements": "B.Tech in Computer Science or IT",
+    "experience_requirements": "Basic experience deploying apps to cloud environments",
+    "location": "Bangalore, India",
+    "work_mode": "Hybrid",
+    "duration": "6 Months",
+    "stipend": "INR 30,000 / month",
+    "other_requirements": "Proficiency in writing declarative infrastructure configurations. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT030",
+    "internship_title": "Modern Web & React Developer Intern",
+    "company_name": "OmniFront Labs (Synthetic Sample)",
+    "category": "Web Development",
+    "description": "Build responsive modular web interfaces using React, Next.js, TypeScript, and state management.",
+    "required_skills": [
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "preferred_skills": [
+      "Next.js",
+      "Tailwind",
+      "REST API",
+      "Git"
+    ],
+    "education_requirements": "Undergraduate in Computer Science, Design, or Software Engineering",
+    "experience_requirements": "Demonstrated React projects on GitHub or live web demos",
+    "location": "Delhi NCR, India",
+    "work_mode": "Remote",
+    "duration": "4 Months",
+    "stipend": "INR 20,000 / month",
+    "other_requirements": "Solid understanding of React hooks, component lifecycle, and virtual DOM. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT031",
+    "internship_title": "Security Operations & Code Audit Intern",
+    "company_name": "IronWall InfoSec (Synthetic Sample)",
+    "category": "Cybersecurity",
+    "description": "Conduct static and dynamic code security scans, identify software supply chain vulnerabilities, and patch security flaws.",
+    "required_skills": [
+      "Linux",
+      "Python",
+      "Network Security",
+      "Git",
+      "Bash"
+    ],
+    "preferred_skills": [
+      "OWASP",
+      "SAST",
+      "DAST",
+      "Docker"
+    ],
+    "education_requirements": "Degree in Information Security or Computer Science",
+    "experience_requirements": "Understanding of common web application vulnerabilities (SQLi, XSS, CSRF)",
+    "location": "Pune, India",
+    "work_mode": "Remote",
+    "duration": "3 Months",
+    "stipend": "INR 22,000 / month",
+    "other_requirements": "Knowledge of security testing methodology and safe coding practices. Synthetic sample listing."
+  },
+  {
+    "internship_id": "INT032",
+    "internship_title": "AI Solutions & LLM Prototyping Intern",
+    "company_name": "DeepThought Labs (Synthetic Sample)",
+    "category": "Generative AI",
+    "description": "Prototype enterprise search, Q&A, and document summarization applications powered by LLMs and vector retrieval.",
+    "required_skills": [
+      "Python",
+      "Generative AI",
+      "Large Language Models",
+      "Vector Database",
+      "FastAPI"
+    ],
+    "preferred_skills": [
+      "RAG",
+      "LangChain",
+      "ChromaDB",
+      "PostgreSQL"
+    ],
+    "education_requirements": "B.Tech/M.S. in CS or Artificial Intelligence",
+    "experience_requirements": "Experience developing conversational or document-retrieval AI pipelines",
+    "location": "Bangalore, India",
+    "work_mode": "Hybrid",
+    "duration": "6 Months",
+    "stipend": "INR 35,000 / month",
+    "other_requirements": "Understanding of vector search indexing and LLM prompt design. Synthetic sample listing."
+  }
+]
